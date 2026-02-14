@@ -7,7 +7,7 @@ export interface TUser {
   email: string
   profileImg?: string
   password: string
-  role:  'admin' |"user" |"superAdmin" | "teacher"
+  role:  'admin' |"user" |"superAdmin"
   status: 'active' | 'blocked' | "pending"
   userName:string
 }

@@ -34,7 +34,7 @@ const UserSchema = new Schema<TUser, UserModel>(
     },
     role: {
       type: String,
-      enum: ['admin', 'user','superAdmin', "teacher"],
+      enum: ['admin', 'user','superAdmin'],
       default: 'user'
     },
 

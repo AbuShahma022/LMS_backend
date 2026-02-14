@@ -1,6 +1,12 @@
 import { Router } from "express";
 import { AuthRoutes } from "../modules/auth/auth.route";
 import { UserRoutes } from "../modules/user/user.route";
+import { TeacherRoutes } from '../modules/teacher/teacher.route'
+import { CourseRoutes } from '../modules/course/course.route'
+import { LessonRoutes } from '../modules/lesson/lesson.route'
+import { EnrollmentRoutes } from '../modules/enrollment/enrollment.route'
+
+
 
 interface IRoute {
     path: string;
@@ -18,6 +24,29 @@ const allRoutes: IRoute[] = [
         path: "/user",
         route: UserRoutes,
     },
+
+     {
+    path: '/teachers',
+    route: TeacherRoutes
+  },
+  {
+  path: '/courses',
+  route: CourseRoutes
+},
+{
+  path: '/lessons',
+  route: LessonRoutes
+},
+{
+  path: '/enrollments',
+  route: EnrollmentRoutes
+},
+{
+  path: '/enrollments',
+  route: EnrollmentRoutes
+}
+
+
 ];
 
 allRoutes.forEach(({ path, route }) => {

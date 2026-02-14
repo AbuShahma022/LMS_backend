@@ -39,7 +39,8 @@ const loginUser = async (payload: TLoginUser) => {
 
   const jwtPayload = {
     email: user.email,
-    role: user.role
+    role: user.role,
+    userId: user._id
   }
 
   const Token = createToken(

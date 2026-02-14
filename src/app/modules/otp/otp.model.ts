@@ -15,7 +15,7 @@ const otpSchema = new Schema(
       required: true
     }
   },
-  { timestamps: true }
+  { timestamps: true, versionKey: false }
 )
 
 export const Otp = model('Otp', otpSchema)
